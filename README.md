@@ -32,6 +32,6 @@ Four models were trained, saved, loaded and tested separately because Google Col
 
 Overall, all four models were able to fairly accurately predict the values of the bound boxes if the image contained only one pair of spectacles at a time. However, the models did not work properly when predicting the bound boxes for images that had more than one pair of spectacles in frame.
 
-_Google Colabs Notebook Link_: [Here](https://colab.research.google.com/drive/1AyVa0XAHdMetgbGakHl4ZJp0IY7YmFIV?usp=sharing)
+_A Copy of the Google Colabs Notebook_: [Here](https://github.com/Larkuo/Intro-to-Robotics-Final-Project/blob/main/Robotics_Project_Larkuo.ipynb)
 
-_Google Drive Link to Training Data (Images, CSV & Models)_: [Here](https://drive.google.com/drive/folders/1sCGbrnmPyGrnh9lvIrmTCKG5NA8mTQUB?usp=sharing)
+_Link to Training Data & Models (Images, CSV & Models)_: [Here](https://github.com/Larkuo/Intro-to-Robotics-Final-Project/tree/main/data)
